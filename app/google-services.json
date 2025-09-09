@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1037553693692",
+    "project_id": "i-want-to-believe-9f542",
+    "storage_bucket": "i-want-to-believe-9f542.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1037553693692:android:0ea954ab90167fe7e27879",
+        "android_client_info": {
+          "package_name": "com.example.iwanttobelieve"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoPw6F--PzFVD13rJAsiwzBGfxYLCjlhM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
